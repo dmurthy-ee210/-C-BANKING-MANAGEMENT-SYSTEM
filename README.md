@@ -373,7 +373,3 @@ The file used by the program is:
 `customersDetails.dat`
 
 The `saveData()` function stores the account and transaction information, while the `loadData()` function retrieves previously saved records when the application starts.
-
-
-
-**Note:** This is an educational project developed to demonstrate basic C programming and data structure concepts. It is not intended for real banking or financial transactions.
